@@ -52,3 +52,6 @@ export const rootAgent = new LlmAgent({
   instruction: "You are a helpful assistant. Delegate tasks to your sub-agents when appropriate.",
   subAgents: [myAgentGoogleSearchAgent, myAgentUrlContextAgent],
 });
+
+// npx adk web
+// To run the agent, use the command above in your terminal.

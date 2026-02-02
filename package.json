@@ -1,7 +1,20 @@
 {
+  "name": "jira-confluence-gemini-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "tsx agent.ts",
+    "dev": "tsx watch agent.ts"
+  },
   "dependencies": {
     "@google/adk": "^0.3.0",
     "dotenv": "^17.2.3",
     "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@google/adk-devtools": "^0.3.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
   }
 }
